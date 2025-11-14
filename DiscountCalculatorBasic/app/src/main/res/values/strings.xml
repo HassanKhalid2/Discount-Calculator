@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Discount Calculator Basic</string>
+    <string name="copyright">Copyright &#169; 2025 Hassan </string>
+    <string name="about_text">This is simple demo application to demonstration the use of menu in Android Mobile application</string>
+</resources>

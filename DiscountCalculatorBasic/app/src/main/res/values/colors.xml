@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Light theme -->
+    <color name="my_light_primary">#F9AA33</color>      <!-- orange accent -->
+    <color name="my_light_primaryDark">#4A6572</color>  <!-- deep blue-gray background -->
+    <color name="my_light_textcolor">#000000</color>    <!-- black text (better for light bg) -->
+
+    <!-- Dark theme -->
+    <color name="my_dark_primary">#121212</color>       <!-- dark gray background -->
+    <color name="my_dark_primary_dark">#000000</color>  <!-- pure black for toolbar/status -->
+    <color name="my_dark_textcolor">#FFFFFF</color>     <!-- white text (contrast) -->
+</resources>
